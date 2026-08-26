@@ -1,0 +1,1339 @@
+body {
+    background-color: aliceblue;
+
+}
+
+/* header style  */
+
+header {
+
+    position: sticky;
+    top: 0px;
+    display: block;
+    z-index: 2000;
+}
+
+header div.container {
+
+
+    /* width: 100%; */
+    background-color: aliceblue;
+    height: auto;
+    display: flex;
+
+}
+
+.container .logo {
+    position: relative;
+    /* right: 10%; */
+    font-family: cursive;
+    color: rgb(233, 118, 37);
+    font-size: 20px;
+
+}
+
+
+.container {
+    padding-left: 100px;
+    padding-right: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.bg img {
+
+    width: 100%;
+    height: 712px;
+
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    position: relative;
+    right: 50%;
+
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+}
+
+a {
+    color: rgb(233, 118, 37);
+    text-decoration: none;
+    padding: 5px;
+    margin: 10px;
+    justify-content: space-between;
+
+}
+.log:hover{
+    background-color: rgb(233, 118, 37);
+}
+
+a.active {
+    background-color: rgb(233, 118, 37);
+    color: aliceblue;
+}
+
+a:hover {
+    border: solid;
+    border-color: aliceblue aliceblue rgb(233, 118, 37) aliceblue;
+     background-color: rgb(192, 213, 240); 
+
+}
+ #new li:hover a {
+    border: solid;
+    border-color: rgb(233, 118, 37) rgb(233, 118, 37)  aliceblue rgb(233, 118, 37);
+    color: #717171;
+    background-color: rgb(233, 118, 37);
+}
+
+#f2 {
+    position: relative;
+    left: 12px;
+
+}
+
+#f3 {
+    position: relative;
+    left: 1.6%;
+
+}
+#f4 {
+    position: relative;
+    left: 0.8%;
+
+}
+
+
+
+/* end header style */
+
+
+.intro {
+    /* display: inline-block; */
+    position: relative;
+    left: 25%;
+    bottom: 650px;
+    color: aliceblue;
+
+}
+
+.hl {
+    font-size: 50px;
+    color: aliceblue;
+    position: relative;
+    left: 5%;
+
+
+}
+
+.def {
+    position: relative;
+    font-size: 20px;
+    left: -8%;
+}
+
+#Sh {
+
+    color: rgb(233, 118, 37);
+    position: relative;
+    font-family: cursive;
+    font-size: 25px;
+}
+
+/* welcome */
+.welcome {
+    position: relative;
+    /* right: 10%; */
+    font-family: cursive;
+    color: rgb(233, 118, 37);
+    font-size: 40px;
+    left: 30%;
+    bottom: 180px;
+}
+
+
+.welcome1 {
+    position: relative;
+    /* right: 10%; */
+    font-family: cursive;
+    color: rgb(233, 118, 37);
+    font-size: 40px;
+    left: 20%;
+    bottom: 180px;
+}
+
+img {
+    width: 170px;
+    height: 500px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+    margin-right: 20%;
+    position: relative;
+
+}
+
+.m1 img {
+
+    left: 60%;
+    display: inline;
+    margin: 10px;
+    float: left;
+    padding: 5px;
+
+}
+
+.m2 img {
+
+    left: 60%;
+    display: inline;
+    margin: 10px;
+    float: left;
+    padding: 5px;
+
+}
+
+.m3 img {
+
+    left: 60%;
+    display: inline;
+    margin: 10px;
+    float: left;
+    padding: 5px;
+}
+.m3 img:hover {
+    filter: grayscale(1);
+    transform: scale(1.03);
+}
+
+.m2 img:hover {
+    filter: grayscale(1);
+    transform: scale(1.03);
+}
+.m1 img:hover {
+    filter: grayscale(1);
+    transform: scale(1.03);
+}
+.ex {
+    position: relative;
+    right: 30%;
+    bottom: -190px;
+    font-size: 50px;
+}
+
+
+/* footer css */
+
+div.footer {
+    background-color: rgb(233, 118, 37);
+    width: 100%;
+    height: 450px;
+    display: inline-block;
+    position: relative;
+    justify-content: center;
+    align-content: center;
+    color: white;
+    bottom: -225px;
+}
+
+
+.iconn img {
+    width: 90px;
+    height: auto;
+    position: relative;
+
+
+
+}
+
+
+.iconn img.c {
+    width: 17px;
+}
+
+.f-2 .iconn:hover  img.c {
+    transform: scale(.9);
+}
+
+.f-2 .iconn:hover p {
+    transform: scale(.9);
+}
+
+.f-3 .iconn:hover  img.c {
+    transform: scale(.9);
+}
+
+.f-3 .iconn:hover p {
+    transform: scale(.9);
+}
+
+
+.f-4 .iconn:hover  img.c {
+    transform: scale(.9);
+}
+
+.f-4 .iconn:hover p {
+    transform: scale(.9);
+}
+
+.f-5 .iconn:hover  img.c {
+    transform: scale(.9);
+}
+
+.f-5 .iconn:hover p {
+    transform: scale(.9);
+}
+
+
+
+
+.f-1 h3 {
+    height: auto;
+    position: relative;
+    display: flex;
+    left: 10%;
+    font-family: cursive;
+    font-size: 30px;
+
+}
+
+.f-2 {
+    height: auto;
+    position: relative;
+    display: flex;
+    left: 10%;
+
+
+}
+
+.f-3 {
+    height: auto;
+    position: relative;
+    left: 10%;
+
+
+}
+
+.f-4 {
+    height: auto;
+    position: relative;
+    left: 10%;
+
+
+}
+
+.f-5 {
+    height: auto;
+    position: relative;
+    left: 10%;
+
+
+}
+
+.f-6 {
+    height: auto;
+    position: relative;
+    left: 40%;
+    font-size: 20px;
+
+
+}
+
+.menu {
+    position: relative;
+    left: 79%;
+    bottom: 366px;
+
+}
+
+ol {
+    list-style: none;
+    position: relative;
+    left: -94%;
+
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 5px;
+    margin: 10px;
+    justify-content: space-between;
+
+}
+
+.menu h3 {
+    height: auto;
+    position: relative;
+    display: flex;
+    right: 2%;
+    font-family: cursive;
+    font-size: 30px;
+
+}
+
+.link:hover a {
+    color: black;
+}
+
+
+
+
+
+
+/* services page */
+
+
+
+.services {
+    color: orange;
+    font-family: cursive;
+    font-size: 50px;
+    position: relative;
+    left: 5%;
+}
+
+div.resturn {
+
+    position: relative;
+    display: flex;
+
+}
+
+p#par1 {
+    color: orange;
+    font-family: cursive;
+    font-size: 40px;
+    position: relative;
+    left: 10%;
+
+}
+
+#img1:hover {
+
+    transform: scale(1.6);
+}
+
+#img2:hover {
+
+    transform: scale(1.6);
+}
+
+#img3:hover {
+
+    transform: scale(1.6);
+}
+
+#img4:hover {
+
+    transform: scale(1.6);
+}
+
+
+#img1 {
+
+    top: 52px;
+    left: 17%;
+    width: 310px;
+    height: 250px;
+    position: relative;
+    border: none;
+    border-radius: 10%;
+
+
+}
+
+pre#pree1 {
+    position: relative;
+    right: 14%;
+    top: 149px;
+
+}
+
+p#par2 {
+    color: orange;
+    font-family: cursive;
+    font-size: 40px;
+    position: relative;
+    top: 80px;
+    left: 133%;
+}
+
+#img2 {
+
+    left: 11%;
+    width: 310px;
+    height: 250px;
+    position: relative;
+    bottom: -90px;
+    border: none;
+    border-radius: 10%;
+
+
+}
+
+pre#pree2 {
+    position: relative;
+    left: 95%;
+    top: 72px;
+
+
+
+}
+
+p#par3 {
+    color: orange;
+    font-family: cursive;
+    font-size: 40px;
+    position: relative;
+    left: 10%;
+    top: 80px;
+}
+
+#img3 {
+
+    top: 100px;
+    left: 24%;
+    width: 310px;
+    height: 250px;
+    position: relative;
+    border: none;
+    border-radius: 10%;
+
+}
+
+pre#pree3 {
+    position: relative;
+    right: 14%;
+    top: 220px;
+
+}
+
+p#par4 {
+    color: orange;
+    font-family: cursive;
+    font-size: 40px;
+    position: relative;
+    top: 90px;
+    left: 23%;
+}
+
+#img4 {
+
+    left: 11%;
+    width: 310px;
+    height: 250px;
+    position: relative;
+    bottom: -90px;
+    border: none;
+    border-radius: 10%;
+
+}
+
+pre#pree4 {
+    position: relative;
+    left: 2%;
+    top: 250px;
+
+}
+
+p#par1:hover {
+    color: #717171;
+}
+p#par2:hover {
+    color: #717171;
+}
+p#par3:hover {
+    color: #717171;
+}
+p#par4:hover {
+    color: #717171;
+}
+
+/* services end */
+
+
+/* about us css */
+/* Slideshow container */
+.slideshow-container {
+    max-width: 1000px;
+    position: relative;
+    /* margin: auto; */
+    right: 3%;
+    /* top: -53%; */
+    margin-top: 3%;
+}
+.active {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+
+ img.slidee {
+    width: 130%;
+    height: 1351px;
+    position: relative;
+    display: inline;
+   left: 5%;
+    border: none;
+    border-radius: 10%;
+    top: 200px;
+}
+
+
+/* slide css end  */
+
+
+/* about css */
+.about {
+    position: relative;
+    display: grid;
+    right: 1%;
+}
+
+div.rooms {
+    top: 100px;
+    position: relative;
+    display: inline-block;
+    background-color: orange;
+    width: 232px;
+    height: 235px;
+    border: none;
+    border-radius: 10%;
+    left: 15%;
+
+}
+.rooms:hover {
+    background-color: rgba(179, 121, 14, 0.893);
+}
+
+#roomm {
+    width: 107px;
+    height: auto;
+    position: relative;
+    left: 25%;
+
+
+}
+
+#proomm {
+    left: 32%;
+    color: black;
+    position: relative;
+    font-family: cursive;
+    font-size: 30px;
+}
+ #proom1 {
+    color: black;
+    position: relative;
+    font-family: cursive;
+    font-size: 32px;
+    bottom: 40px;
+    left: 30%;
+}
+
+
+
+
+#staff {
+    position: relative;
+    display: inline-block;
+    background-color: orange;
+    width: 235px;
+    height: 236px;
+    border: none;
+    border-radius: 10%;
+    left: 70%;
+    bottom: 137px;
+
+}
+
+#staff:hover {
+    background-color: rgba(179, 121, 14, 0.893);
+}
+#staffs {
+    width: 107px;
+    height: auto;
+    position: relative;
+    left: 25%;
+}
+
+#staffss {
+    left: 32%;
+    color: black;
+    position: relative;
+    font-family: cursive;
+    font-size: 30px;
+}
+#staffss1 {
+    color: black;
+    position: relative;
+    font-family: cursive;
+    font-size: 32px;
+    bottom: 40px;
+    left: 30%;
+}
+#clentt {
+    position: relative;
+    display: inline-block;
+    background-color: orange;
+    width: 235px;
+    height: 236px;
+    border: none;
+    border-radius: 10%;
+    left: 43%;
+    bottom: 373px;
+}
+
+#clentt:hover {
+    background-color: rgba(179, 121, 14, 0.893);
+}
+#clents {
+    width: 107px;
+    height: auto;
+    position: relative;
+    left: 25%;
+
+}
+#clentss {
+    left: 32%;
+    color: black;
+    position: relative;
+    font-family: cursive;
+    font-size: 30px;
+}
+#clentss1 {
+    color: black;
+    position: relative;
+    font-family: cursive;
+    font-size: 32px;
+    bottom: 40px;
+    left: 30%;
+
+}
+
+.services1 {
+    color: orange;
+    font-family: cursive;
+    font-size: 50px;
+    position: relative;
+    left: 3%;
+    bottom: 150px;
+}
+.services2 {
+    color: orange;
+    font-family: cursive;
+    font-size: 50px;
+    position: relative;
+    left: 5%;
+    top: 50px;
+   
+}
+
+
+.services3 {
+    color: orange;
+    font-family: cursive;
+    font-size: 50px;
+    position: relative;
+    left: 3%;
+}
+
+
+
+
+.book2  {
+    position: relative;
+    display: flex;
+}
+.book1 {
+    position: relative;
+    display: flex;
+    left: 50%;
+    bottom: 350px
+}
+
+.book {
+    position: relative;
+    display: flex;
+    /* left: 50%; */
+    bottom: 450px
+    
+}
+
+.book3  {
+    position: relative;
+    display: flex;
+}
+.book4 {
+    position: relative;
+    display: flex;
+    left: 50%;
+    bottom: 350px
+}
+
+.book5 {
+    position: relative;
+    display: flex;
+    /* left: 50%; */
+    bottom: 450px
+    
+}
+
+.rooom1 {
+
+    position: relative;
+    display:block;
+    border: solid orange;
+    left: 10%;
+
+
+}
+#room1 {
+    width: 500px;
+    height: auto;
+}
+
+#room1:hover {
+    filter: grayscale(1);
+    transform: scale(1.03);
+}
+#mp {
+    background-color:rgb(233, 118, 37) ;
+    font-family: cursive;
+    position: relative;
+    display: flex;
+    width: 150px;
+    height: 50px;
+    font-size: 20px;
+    bottom: 179px;
+    left: 70%;
+}
+#mp:hover {
+    
+    transform: scale(1.3);
+}
+
+.stickers {
+    position: relative;
+    display: flex;
+    top: 30px;
+
+}
+.stickers img {
+    width: 120px;
+    height: 85px;
+}
+
+.stickers img:hover {
+    transform: scale(0.6);
+
+}
+.child {
+    position: relative;
+    display: flex; 
+    padding: 5%;
+    width: 164px;
+}
+.child p {
+    font-family: cursive;
+    font-size: 15px;
+}
+
+button {
+    background-color:rgb(233, 118, 37) ;
+    color: aliceblue;
+    font-family: cursive;
+    font-size: 30px;
+    border: none;
+    border-radius: 10%;
+    position: relative;
+    width: 200px;
+    height: 100px;
+    left: 30%;
+    bottom: 28px;
+}
+
+
+#btn1 {
+    color: aliceblue;
+
+}
+
+#btn1:hover {
+    background-color:rgb(233, 118, 37) ;
+    color: #717171;
+    border: none;
+}
+
+
+
+
+
+
+
+
+
+.form {
+    background-color:rgb(233, 118, 37) ;
+    border: none;
+    border-radius: 10%;
+    width: 600px;
+    height: auto;
+    filter: opacity(80%);
+    position: relative;
+    bottom: 380px;
+    left: 28%;
+   
+}
+
+.form1 {
+    background-color:rgb(233, 118, 37) ;
+    border: none;
+    border-radius: 10%;
+    width: 600px;
+    height: auto;
+    filter: opacity(80%);
+    position: relative;
+   bottom: 703px; 
+     left: 20%; 
+}
+
+
+
+.form input[type="email"]  {
+    width: 300px;
+    height: 50px;
+    position: relative;
+    border: 3px solid orange;
+    margin: 10px;
+    left: 10%;
+  }
+
+  .form input[type="text"]  {
+   width: 300px;
+   height: 50px;
+   position: relative;
+   border: 3px solid orange;
+   margin: 10px;
+   left: 10%;
+ }
+ .form input[type="number"]  {
+   width: 300px;
+   height: 50px;
+   position: relative;
+   border: 3px solid orange;
+   margin: 10px;
+   left: 10%;
+ }
+ .form input[type="password"]  {
+    width: 300px;
+    height: 50px;
+    position: relative;
+    border: 3px solid orange;
+    margin: 10px;
+    left: 10%;
+  }
+  .form input[type="date"]  {
+    width: 300px;
+    height: 50px;
+    position: relative;
+    border: 3px solid orange;
+    margin: 10px;
+    left: 10%;
+   
+  }
+ .form input[type="submit"]  {
+   width: 100px;
+   height: 50px;
+   position: relative;
+   background-color: orange;
+   border: none;
+   border-radius: 20%;
+   margin: 10px;
+   left: 10%;
+   color: black;
+ }
+ .form h4 {
+  
+   font-size: 15px;
+   position: relative;
+   left: 10%;
+   font-family: cursive;
+
+
+}
+.form h4 a {
+   color: orange;
+   font-size: 25px;
+    position: relative;
+    left: 10%;
+    font-family: cursive;
+ 
+
+}
+.form span {
+
+position: relative;
+   font-size: 20px;
+   left: 10%;
+   font-family: cursive;
+}
+
+/******************************************************/
+
+.form1 input[type="email"]  {
+    width: 300px;
+    height: 50px;
+    position: relative;
+    border: 3px solid orange;
+    margin: 10px;
+    left: 10%;
+  }
+
+ .form1 input[type="password"]  {
+   width: 300px;
+   height: 50px;
+   position: relative;
+   border: 3px solid orange;
+   margin: 10px;
+   left: 10%;
+ }
+ .form1 input[type="submit"]  {
+   width: 100px;
+   height: 50px;
+   position: relative;
+   background-color: orange;
+   border: none;
+   border-radius: 20%;
+   margin: 10px;
+   left: 10%;
+   font-family:Arial, Helvetica, sans-serif;
+   color: black; 
+font-size: large;
+}
+ .form1 h4 {
+  
+   font-size: 15px;
+   position: relative;
+   left: 10%;
+   font-family: cursive;
+  
+
+
+}
+.form2 h4 {
+  
+    font-size: 15px;
+    position: relative;
+    left: 10%;
+    font-family: cursive;
+   
+ 
+ 
+ }
+/****************************************************************/
+.form2 {
+    background-color:rgb(233, 118, 37) ;
+    border: none;
+    border-radius: 10%;
+    width: 700px;
+    height: auto;
+    filter: opacity(80%);
+    position: relative;
+    bottom:-72px;
+     left: 20%; 
+}
+.form2 input[type="text"]  {
+    width: 300px;
+    height: 50px;
+    position: relative;
+    border: 3px solid orange;
+    margin: 10px;
+    left: 10%;
+  }.form2 input[type="number"]  {
+    width: 300px;
+    height: 50px;
+    position: relative;
+    border: 3px solid orange;
+    margin: 10px;
+    left: 10%;
+  }.form2 input[type="email"]  {
+    width: 300px;
+    height: 50px;
+    position: relative;
+    border: 3px solid orange;
+    margin: 10px;
+    left: 10%;
+  }
+  .form2 input[type="radio"]  {
+    width: 25px;
+    height: 25px;
+    position: relative;
+    border: 3px solid orange;
+    margin: 10px;
+    left: 10%;
+  }
+  .form2 input[type="password"]  {
+     width: 300px;
+     height: 50px;
+     position: relative;
+     border: 3px solid orange;
+     margin: 10px;
+     left: 10%;
+   }
+   .form2 input[type="date"]  {
+     width: 300px;
+     height: 50px;
+     position: relative;
+     border: 3px solid orange;
+     margin: 10px;
+     left: 10%;
+    
+   }
+  .form2 input[type="submit"]  {
+    width: 100px;
+    height: 50px;
+    position: relative;
+    background-color: orange;
+    border: none;
+    border-radius: 20%;
+    margin: 10px;
+    left: 10%;
+    color: black;
+  }
+.register
+{
+    color: black;
+    font-size: 14px;
+    position: relative;
+    top: -14%;
+    filter: opacity(100%);
+    font-family:Arial, Helvetica, sans-serif;
+    z-index: 1000;
+
+}
+.register:hover
+{
+    background-color:#ffb123;
+   color: aliceblue;
+    border: none;
+    
+}
+.btn
+{
+    width: 100px;
+   height: 50px;
+   position: relative;
+   background-color: #ffb123;
+   border: none;
+   filter: opacity(50%);
+   border-radius: 20%;
+   margin: 10px;
+   left: 49%;
+   bottom: 771px ;
+
+}
+.btn11
+{
+    width: 100px;
+   height: 50px;
+   position: relative;
+   background-color: #ffb123;
+   border: none;
+   filter: opacity(50%);
+   border-radius: 20%;
+   margin: 10px;
+   left: 21%;
+   bottom: 771px ;
+
+}
+.btn1
+{
+    width: 100px;
+   height: 50px;
+   position: relative;
+   background-color: #ffb123;
+   border: none;
+   filter: opacity(50%);
+   border-radius: 20%;
+   margin: 10px;
+   left: -103%;
+   bottom: -71px ;
+
+}
+
+
+.form1 span {
+
+position: relative;
+   font-size: 20px;
+   left: 10%;
+   font-family: cursive;
+}
+
+.form2 span {
+
+    position: relative;
+       font-size: 20px;
+       left: 10%;
+       font-family: cursive;
+    }
+.tarea label{
+   display: inline-block;
+   position: relative;
+   font-size: 30px;
+   color: rgb(233, 118, 37);
+   left: 30%;
+   font-family: cursive;
+   bottom: 200px;
+}
+
+.tarea input[type="textarea"]  {
+   width: 700px;
+   height: 200px;
+   position: relative;
+   border: 3px solid orange;
+   margin: 10px;
+   left: 24%;
+   bottom: 200px;
+  
+ }
+
+
+ /* booking css */
+  #back_login {
+    width: 100% ;
+    height: 900px;
+    
+
+ }
+ #back_book {
+    width: 100% ;
+    height: 1300px;
+    
+
+ }
+
+ .booking span {
+
+    position: relative;
+       font-size: 20px;
+       left: 10%;
+       font-family: cursive;
+    }
+
+    .booking {
+        background-color:rgb(233, 118, 37) ;
+        border: none;
+        border-radius: 10%;
+        width: 600px;
+        height: auto;
+        filter: opacity(80%);
+        position: relative;
+        bottom: 1150px;
+        left: 28%;
+    }
+    .booking input[type="text"]  {
+        width: 300px;
+        height: 50px;
+        position: relative;
+        border: 3px solid orange;
+        margin: 10px;
+        left: 10%;
+    }
+    select  {
+        width: 300px;
+        height: 50px;
+        position: relative;
+        border: 3px solid orange;
+        margin: 10px;
+        left: 10%;
+    }
+    
+    
+    .booking input[type="email"]  {
+        width: 300px;
+        height: 50px;
+        position: relative;
+        border: 3px solid orange;
+        margin: 10px;
+        left: 10%;
+      }
+    
+      .booking input[type="date"]  {
+       width: 300px;
+       height: 50px;
+       position: relative;
+       border: 3px solid orange;
+       margin: 10px;
+       left: 10%;
+     }
+     .booking input[type="number"]  {
+       width: 300px;
+       height: 50px;
+       position: relative;
+       border: 3px solid orange;
+       margin: 10px;
+       left: 10%;
+     }
+    
+     .booking input[type="submit"]  {
+       width: 100px;
+       height: 50px;
+       position: relative;
+       background-color: orange;
+       border: none;
+       border-radius: 20%;
+       margin: 10px;
+       left: 10%;
+     }
+     .btn10 {
+        background-color: rgb(233, 118, 37);
+        color: aliceblue;
+        font-family: cursive;
+        font-size: 30px;
+        border: none;
+        border-radius: 10%;
+        position: relative;
+        width: 203px;
+        height: 79px;
+        left: -25%;
+        bottom: -10px;
+     }
+
+
+
+
+
+
+
+
+
+
+

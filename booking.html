@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel</title>
+    <!-- <link rel="stylesheet" href="css/fontawesome-free-5.15.4-web/css/all.min.css.css"> -->
+    <link rel="stylesheet" href="./css/style.css" type="text/css"/>
+</head>
+<body>
+
+
+ <header>
+<div class="container">
+    
+<div class = "logo">
+    <h1>seaShell Hotel</h1>
+</div>
+ 
+    <nav>
+        <ul>
+            <li><a class="active" href="index.php">Home</a></li>
+            <li><a href="serveces.html">Services</a></li>
+            <li><a href="about.html">About US</a></li>
+            <div style="background-color: rgb(233, 118, 37);
+    text-decoration: none;
+    padding: 5px;
+    margin: 10px;
+    justify-content: space-between;"> <a class="log" style="color: white;" href="Hotel/admin/logout.php" >Logout</a> </div>
+    
+        </ul>
+       
+    </nav>
+</div>
+</header>
+
+<div class="slideshow-container">
+<div class="mySlides fade">
+  
+  <img class ="slidee" src="..\web_project\Img\slide\1703612416391.jpg">
+
+</div>
+
+<div class="mySlides fade">
+  
+  <img class ="slidee" src="..\web_project\Img\slide\1703612250684.jpg">
+ 
+</div>
+<div class="mySlides fade">
+  
+    <img class ="slidee" src="..\web_project\Img\slide\1703612685775.jpg">
+   
+  </div>
+  <div class="mySlides fade">
+  
+    <img class ="slidee" src="..\web_project\Img\slide\1703612708841.jpg">
+   
+  </div>
+  <div class="mySlides fade">
+  
+    <img class ="slidee" src="..\web_project\Img\slide\package-1.jpg">
+   
+  </div>
+</div>
+<br>
+  <br>
+<?php
+if(isset($_POST['add']))
+                 {
+               
+                    if(empty($_POST['book_id']))
+                    {
+                    if(empty($_POST['name']))
+                    {
+                        $errors["name"]="<span style='color:red'> <script>alert('enter your arrival date ...')</script></span>";
+                    }
+                    else{
+                        $sql = "insert into booking (First_name,Last_name,arrival_date ,depanture_date ,phone_number,guest_count,type ) values (:x1 , :x2 , :x3 , :x4, :x5, :x6, :x7)";
+                    $q = $conn->prepare($sql);
+                     $q->execute(array('x1'=>$_POST['name'], 'x2'=>$_POST['lname'], 'x3'=>$_POST['arrdate'], 'x4'=>$_POST['depdate'], 'x5'=>$_POST['phone'], 'x6'=>$_POST['gcount'], 'x7'=>$_POST['option']));
+                     if($q->rowcount())
+                     echo "<h4 class='alert alert-success'>added successfuly</h4>"; 
+                    else                
+                     echo "<script>alert('error');</script>";
+                    }
+                }
+                else
+                {
+                    $sql = "update booking set First_name=:x1, Last_name=:x2, arrival_date=:x3, depanture_date=:x4, phone_number =:x5 ,guest_count=:x6 ,type=:x7 where book_id=:x8 ";
+                    $q = $conn->prepare($sql);
+                    $q->execute(array("x1"=>$_POST["First_name"], "x2"=>$_POST["Last_name"], "x3"=>$_POST["arrival_date"] ,"x4"=>$_POST["depanture_date"],"x5"=>$_POST["phone_number"]  ,"x6"=>$_POST["guest_count"],"x7"=>$_POST["type"] ,"x8"=>$_POST["book_id"] ));
+                    if($q->rowcount())
+                    echo "<h4 class='alert alert-success'>updated successfuly</h4>";
+                else
+                echo "<script>alert('error');</script>";
+                }
+               }
+               ?>
+
+<div class="booking">
+
+<form onsubmit="valid()">
+    
+<br>
+                                            <br><br>
+                                            <br>
+                                            <span>Frist name</span>
+                                            <br>
+                                            <br>
+                                                <input type="text" placeholder="Enter your first name ... " class="form-control" name="name" />
+                                                    <?php  if(isset($errors["name"])) echo $errors["name"]; ?>
+                                                    <br>
+                                            <br>
+                                                    
+                                            <div class="form-group">
+                                                <span>Last name</span>
+                                                <br>
+                                            <br>
+                                                <input type="text" placeholder="Enter your last name ...  " class="form-control" name="lname" />
+                                                    <?php  if(isset($errors["lname"])) echo $errors["lname"]; ?>
+                                                    <br>
+                                            <br>
+
+                                                    
+                                            <div class="form-group">
+                                                <span>Phone number</span>
+                                                <br>
+                                            <br>
+                                                <input type="number" placeholder=" Enter your phone numeber ... " class="form-control" name="phone"  />
+                                                    <?php  if(isset($errors["phone"])) echo $errors["phone"]; ?>
+                                                    <br>
+                                            <br>
+
+
+
+                                            <div class="form-group">
+                                                <span>Arrival date</span>
+                                                <br>
+                                            <br>
+                                                <input type="date" placeholder=" " class="form-control" name="arrdate" />
+                                                    <?php  if(isset($errors["arrdate"])) echo $errors["arrdate"]; ?>
+                                                    <br>
+                                            <br>
+                                            </div>
+
+                                            <div class="form-group">
+                                                <span>Depanture date</span>
+                                                <br>
+                                            <br>
+                                                <input type="date" placeholder=" "
+                                                    class="form-control" name="depdate" />
+                                                    <?php  if(isset($errors["depdate"])) echo $errors["depdate"]; ?>
+                                            </div>
+                                            <br>
+                                            <br>
+
+                                            <div class="form-group">
+                                                <span>Guest count</span>
+                                                <br>
+                                            <br>
+                                                <input type="number" placeholder="Enter number of guest to book ... "
+                                                    class="form-control" name="gcount"  min=1 />
+                                                    <?php  if(isset($errors["gcount"])) echo $errors["gcount"]; ?>
+                                            </div>
+                                            <br>
+                                            <br>
+                                            <div class="form-group">
+                                            <br>
+                                            <br>
+                                                <span for="option">type</span>
+                                                <br>
+                                                <br>
+                                                 <select name="option">
+                                                 <option value="1">1 - Room with one bed </option>
+                                                 <option value="2">2 - Room with two beds   </option>
+                                                 <option value="3">3 - Room with three beds    </option>
+                                                 <option value="4">4 - one room suit  </option>
+                                                 <option value="5">5 - two rooms suit    </option>
+                                                 <option value="6">6 - three rooms suit    </option>
+                                                 </select>
+                                                    <?php  if(isset($errors["option"])) echo $errors["option"]; ?>
+                                            </div>
+                                            <br>
+                                            <br>
+                                            <div style="float:right;">
+                                                <button type="submit"  name="add" class="btn10">Add book</button>
+                                                <button type="reset" class="btn10" >Cancel</button>
+                                            </div>
+
+                                    </div>
+                                    </form>
+
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <hr />
+
+
+  </form>
+</div>
+
+
+
+
+<br>
+     <br> 
+     <div class="footer">
+    <div class="f-1">
+     <h3 >___Contact___ </h3>
+    
+    </div>
+      <div class="f-2">
+      <div class = "iconn"> 
+      <img class = "c" src="../web_project/Img/call-icon.png" >
+      <p> + 77 7777 777 / +73 3333 333</p></div>
+      </div>
+      <div class="f-3">
+      <div class = "iconn"> 
+        <img class = "c" src="../web_project/Img/map-icon.png" >
+        <p>Yemen / AlHodida</p></div>
+        </div> 
+        <div class="f-4">
+        <div class = "iconn"> 
+        <img class = "c" src="../web_project/Img/mail-icon.png" >
+        <p>seaShell_hotel@gmail.com</p></div>
+        </div>
+        <div class="f-5">
+         <div class = "iconn">
+      <img src="../web_project/Img/social-icon.png"title="@seaShell_hotel">
+    </div></div>
+      <div class="f-6">
+    <h6><p>seaShell hotel  &copy; 2023  Design By  <span>Raghad Alqtani</span>  all right reserved</p></h6>
+</div>
+
+    <div class = "menu">
+    <h3 >___Menu___ </h3>
+    <nav>
+        <ol><div id = "new">
+            <li><a id="f1" class="active" href="index.html">Home</a></li>
+            <li><a id="f2" href="Serveces.html">  Services</a></li>
+            <li><a id="f3" href="about.html">  About US</a></li>
+            <div style="background-color: rgb(233, 118, 37);
+    text-decoration: none;
+    padding: 5px;
+    margin: 10px;
+    justify-content: space-between;"> <a class="log" style="color: white;" href="Hotel/admin/logout.php" >Logout</a> </div>
+           
+           </div>
+        </ol>
+       
+    </nav>
+    </div>
+
+</div>
+
+    
+</body>
+</html>
